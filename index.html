@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital e Proteção de Dados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-content">
+            <div>
+                <h1>Segurança Digital e Proteção de Dados</h1>
+                <p class="subtitle">Os desafios da privacidade empresarial na era da hiperconectividade</p>
+            </div>
+            <!-- Botão Bônus JS: Alternar Tema -->
+            <button id="theme-toggle" class="btn-theme" aria-label="Alternar tema">🌙 Modo Escuro</button>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container">
+
+        <!-- Seção 1: Introdução com Imagem -->
+        <section class="card intro-section">
+            <div class="intro-text">
+                <h2>O Novo Ouro da Era Digital</h2>
+                <p>
+                    Vivemos em um mundo hiperconectado, onde empresas coletam, armazenam e processam bilhões de dados todos os dias. Informações financeiras, históricos de navegação e dados pessoais de clientes tornaram-se ativos valiosos — e alvos constantes de cibercriminosos.
+                </p>
+                <p>
+                    Garantir a segurança da informação deixou de ser apenas uma questão técnica de TI para se tornar uma obrigação legal e estratégica fundamental para a sobrevivência e reputação de qualquer organização.
+                </p>
+            </div>
+            <div class="intro-image">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" 
+                     alt="Cadeado digital representando cibersegurança e proteção de dados">
+                <span class="caption">A proteção de dados exige tecnologia avançada e conscientização constante.</span>
+            </div>
+        </section>
+
+        <!-- Seção 2: Principais Ameaças vs Pilares de Proteção -->
+        <section class="grid-section">
+            <article class="card">
+                <h3>🚨 Principais Ameaças Empresariais</h3>
+                <ul>
+                    <li><strong>Phishing e Engenharia Social:</strong> Golpes que enganam funcionários para roubar senhas e acessos corporativos.</li>
+                    <li><strong>Ransomware:</strong> Sequestro de bancos de dados da empresa com exigência de resgate financeiro.</li>
+                    <li><strong>Vazamento de Dados:</strong> Falhas em servidores ou dispositivos desprotegidos que expõem informações confidenciais de clientes.</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>🛡️ Boas Práticas e Defesa</h3>
+                <ul>
+                    <li><strong>Autenticação Multifator (MFA):</strong> Exigir uma segunda etapa de verificação além da senha tradicional.</li>
+                    <li><strong>Criptografia e Backups:</strong> Codificar dados sensíveis e manter cópias de segurança isoladas da rede principal.</li>
+                    <li><strong>Conformidade com a LGPD:</strong> Coletar apenas dados estritamente necessários e garantir transparência ao usuário.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Seção 3: A Trindade da Segurança (CID) -->
+        <section class="card">
+            <h2>Os 3 Pilares da Segurança da Informação</h2>
+            <p>
+                Toda política moderna de privacidade empresarial baseia-se na tríade <strong>CID</strong>, que orienta como os dados devem ser tratados dentro e fora das redes corporativas:
+            </p>
+            <div class="pillars-grid">
+                <div class="pillar-item">
+                    <span class="badge">Confidencialidade</span>
+                    <p>Garantir que apenas pessoas autorizadas tenham acesso às informações.</p>
+                </div>
+                <div class="pillar-item">
+                    <span class="badge">Integridade</span>
+                    <p>Assegurar que os dados não sejam alterados ou destruídos de forma indevida.</p>
+                </div>
+                <div class="pillar-item">
+                    <span class="badge">Disponibilidade</span>
+                    <p>Manter os sistemas e dados acessíveis sempre que a empresa precisar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Interatividade Bônus (JavaScript) -->
+        <section class="card interactive-section">
+            <h2>🔐 Testador de Força de Senha (Bônus Interativo)</h2>
+            <p>A maioria das invasões começa com senhas fracas. Digite uma senha fictícia abaixo para testar o nível de segurança dela em tempo real:</p>
+            
+            <div class="password-tester">
+                <input type="text" id="password-input" placeholder="Digite uma senha para testar (ex: Empresa@2026)...">
+                <div class="strength-bar-container">
+                    <div id="strength-bar" class="strength-bar"></div>
+                </div>
+                <p id="strength-feedback" class="feedback-text">Aguardando digitação...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>Desenvolvido por: <strong>Seu Nome Completo Aqui</strong> | Turma: <strong>Sua Turma Aqui</strong></p>
+            <p class="footer-note">Projeto acadêmico sobre Segurança Digital — HTML5, CSS3 e JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
